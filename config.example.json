@@ -1,0 +1,10 @@
+{
+  "timezone": "UTC",
+  "sources": [
+    {
+      "name": "Local Codex",
+      "codex_home": "path/to/local/codex",
+      "enabled": false
+    }
+  ]
+}
